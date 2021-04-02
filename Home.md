@@ -13,9 +13,11 @@
 * Head turns L&R
 
 
+
 **Body:**
 * PVC Mannequin
 * Silicone rubber head/neck, hands and feet
+
 
 
 **Arms:**
@@ -25,10 +27,12 @@
 * 1 degree of freedom for each forearm (twist)
 
 
+
 **Locomotion:**
 * RC Driven Platform (“the chariot”) hacked from a ride-on toy
 * Rechargeable Battery
 * Remote Control
+
 
 
 **AI:**
