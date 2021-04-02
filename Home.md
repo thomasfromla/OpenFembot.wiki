@@ -1,4 +1,4 @@
-**OpenFembot** #OpenFembot
+**OpenFembot - Simone** #OpenFembot
 
 
 **Head:**
