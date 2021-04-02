@@ -2,7 +2,6 @@
 
 
 **Head:**
-
 * Mouth movement synced with words
 * Head movement synced as well
 * Head moves like a human while idle
@@ -20,7 +19,6 @@
 
 
 **Arms:**
-
 * Appropriate arm gesturing is synced with robot’s speech
 * 1 degrees of freedom for each shoulder
 * 1 degree of freedom for each elbow
@@ -28,14 +26,12 @@
 
 
 **Locomotion:**
-
 * RC Driven Platform (“the chariot”) hacked from a ride-on toy
 * Rechargeable Battery
 * Remote Control
 
 
 **AI:**
-
 * Voice input (Speech recognition)
 * Voice output (speech synthesis)
 * Emotion analysis
